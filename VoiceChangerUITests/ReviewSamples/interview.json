@@ -1,0 +1,29 @@
+[
+  {
+    "text": "This is",
+    "start": 0.12,
+    "end": 0.6975
+  },
+  {
+    "text": "Alex Morgan",
+    "start": 0.8415,
+    "end": 1.780625,
+    "kind": "name"
+  },
+  {
+    "text": "Call",
+    "start": 1.924625,
+    "end": 2.366625
+  },
+  {
+    "text": "415-555-0136",
+    "start": 2.510625,
+    "end": 6.57725,
+    "kind": "phone"
+  },
+  {
+    "text": "See you Friday",
+    "start": 6.72125,
+    "end": 7.6345
+  }
+]
